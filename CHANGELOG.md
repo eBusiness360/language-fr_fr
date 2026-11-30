@@ -2,6 +2,18 @@
 
 Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions : [SemVer](https://semver.org/lang/fr/).
 
+## [2.0.4] — 2026-11-30
+
+### Ajouté
+- `core.csv` : « Active filters: » (« Filtres actifs : »), titre de la barre des filtres actifs des grilles
+  de l'administration. Le gabarit de `Magento_Ui` échappe les deux-points (`Active filters\\:`) ; la page
+  cherche la phrase sans antislash. Affiché en français avec `maxcode/module-translation-fixes` 1.1.0 ou
+  plus, qui la fait entrer dans le dictionnaire JavaScript.
+
+### Corrigé
+- `corrections-communautaire.csv` : « Selected Attributes: » devient « Attributs sélectionnés : » ; le pack
+  communautaire donnait « Sélectionnez les attributs: » (sens inversé, espace insécable manquante).
+
 ## [2.0.3] — 2026-11-20
 
 ### Modifié
