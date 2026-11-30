@@ -2,13 +2,34 @@
 
 Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions : [SemVer](https://semver.org/lang/fr/).
 
-## [2.0.4] — 2026-11-30
+## [2.1.0] — 2026-11-30
 
 ### Ajouté
+- `core.csv` : 121 chaînes du cœur que Magento traduit à l'exécution mais que son collecteur de phrases
+  (`i18n:collect-phrases`, base de l'extraction du pack) ignore, faute d'attribut `translate` dans le XML
+  qui les déclare. Aucun pack ne les contenait ; relevées par un audit de l'administration (122 pages).
+  - types de produit du bouton « Add Product » (`product_types.xml`) ;
+  - modèles d'e-mail proposés par « Load default template » (`email_templates.xml`) ;
+  - entités d'import / export (`import.xml`, `export.xml`) ;
+  - formulaires CAPTCHA (`config.xml`) ;
+  - ressources de l'arbre des droits (`acl.xml`) ;
+  - libellés, commentaires et infobulles de la configuration (`system.xml`) : inventaire, ventes,
+    sécurité, CSP, 2FA, reCAPTCHA, Page Builder, Payment Services, médias…
+
+  Les clés reprennent le texte source à l'identique, retours à la ligne et indentation compris : Magento
+  ne les rogne pas (c'est pourquoi « Handles params size… » et « We will disable this feature… »,
+  terminées par une espace dans la source, restaient en anglais malgré une traduction existante).
+  Les chaînes identiques en français (Marketing, Options, Sources…) et les noms propres (DHL, OAuth,
+  Google Pay…) ne sont pas ajoutés.
 - `core.csv` : « Active filters: » (« Filtres actifs : »), titre de la barre des filtres actifs des grilles
   de l'administration. Le gabarit de `Magento_Ui` échappe les deux-points (`Active filters\\:`) ; la page
-  cherche la phrase sans antislash. Affiché en français avec `maxcode/module-translation-fixes` 1.1.0 ou
-  plus, qui la fait entrer dans le dictionnaire JavaScript.
+  cherche la phrase sans antislash.
+- `core.csv` : « Add new value », « Enter new option », « Click to edit », « Select month », « Select year ».
+
+Certaines de ces chaînes ne s'affichent en français qu'avec `maxcode/module-translation-fixes` 1.1.0 ou
+plus, Magento les écrivant en dur ou sans `__()` : « Active filters: », les cinq dernières ci-dessus, les
+formulaires CAPTCHA, ainsi que la pagination (« of %1 »), la page de démarrage et les dispositions de page,
+dont la traduction existait déjà.
 
 ### Corrigé
 - `corrections-communautaire.csv` : « Selected Attributes: » devient « Attributs sélectionnés : » ; le pack

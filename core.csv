@@ -74,9 +74,20 @@
                             
                         "
 "
+                                Any particular payment method will only be visible to customers who's billing address is
+                                valid and website's base currency matches for that method, regardless of the method being enabled here.
+                            ","
+                                Un moyen de paiement n’est proposé au client que si son adresse de facturation est valide pour ce moyen et que la devise de base du site web lui correspond, même s’il est activé ici.
+                            "
+"
                             Allowable values: ""paypal"", ""primary"" (default), your_custom_value (a custom payment page style from your merchant account profile).
                         ","
                             Valeurs autorisées : « paypal », « primary » (par défaut), your_custom_value (un style de page de paiement personnalisé défini dans le profil de votre compte marchand).
+                        "
+"
+                            Apple rejects payments from unverified domains for Apple Pay. Please <a href=""https://paypal.com/mep/businessmanage/account/payments"" target=""_blank"">verify</a> any domain names where you'd like to connect an Apple Pay button. <a href=""https://developer.paypal.com/docs/checkout/apm/apple-pay/"" target=""_blank"">Country restrictions apply</a>.
+                        ","
+                            Apple refuse les paiements Apple Pay provenant de domaines non vérifiés. <a href=""https://paypal.com/mep/businessmanage/account/payments"" target=""_blank"">Vérifiez</a> les noms de domaine sur lesquels vous souhaitez proposer un bouton Apple Pay. <a href=""https://developer.paypal.com/docs/checkout/apm/apple-pay/"" target=""_blank"">Des restrictions par pays s’appliquent</a>.
                         "
 "
                             The background color for the checkout page around the header and payment form.
@@ -92,6 +103,12 @@
                             The image at the top left of the checkout page. Max size is 750x90-pixel. <strong class=""colorRed"">https</strong> is highly encouraged.
                         ","
                             Image en haut à gauche de la page de paiement. Taille maximale : 750x90 pixels. Le <strong class=""colorRed"">https</strong> est vivement recommandé.
+                        "
+"
+                            Use the ""Manual Selection"" option on a multi-website setup that has ""Share Customer Accounts"" enabled globally.
+                            If set to ""Manual Selection"", the ""Login as Customer"" admin can select a Store after logging in.
+                        ","
+                            Utilisez l’option « Sélection manuelle » sur une installation à plusieurs sites web où « Partager les comptes clients » est activé globalement. Avec « Sélection manuelle », l’administrateur qui utilise « Connexion en tant que client » choisit un magasin après la connexion.
                         "
 "
                             Will appear as a payment option only for customers who have at least one active billing agreement.
@@ -115,12 +132,70 @@
                         target=""_blank"">les informations de version DevDocs</a>.
                         </p>"
 "
+                        <strong class=""colorRed"">Warning!</strong> Be sure that you have critical.css file for your theme. Other CSS files will be loaded asynchronously.
+                    ","
+                        <strong class=""colorRed"">Attention !</strong> Vérifiez que votre thème dispose d’un fichier critical.css. Les autres fichiers CSS seront chargés de façon asynchrone.
+                    "
+"
+                        <strong class=""colorRed"">Warning!</strong> Enabling MAP by default will hide all product prices on Storefront.
+                    ","
+                        <strong class=""colorRed"">Attention !</strong> Activer le MAP par défaut masque tous les prix des produits sur la boutique.
+                    "
+"
+                        <strong class=""colorRed"">Warning!</strong> Enabling this feature is not recommended on production environments because it represents a potential security risk.
+                    ","
+                        <strong class=""colorRed"">Attention !</strong> Cette fonction est déconseillée en production : elle présente un risque de sécurité.
+                    "
+"
+                        <strong class=""colorRed"">Warning!</strong> When using Store Code in URLs, in some cases system may not work properly if URLs without Store Codes are specified in the third-party services (e.g. PayPal etc.).
+                    ","
+                        <strong class=""colorRed"">Attention !</strong> Avec le code du magasin dans les URL, le système peut mal fonctionner si des URL sans code de magasin sont indiquées dans des services tiers (PayPal, etc.).
+                    "
+"
+                        <strong class=""colorRed"">Warning</strong>:  Do not set to ""No"". User security could be compromised.
+                    ","
+                        <strong class=""colorRed"">Attention</strong> : ne réglez pas sur « Non ». La sécurité des utilisateurs pourrait être compromise.
+                    "
+"
                         <strong class=""colorRed>Warning!</strong> When using Store Code in URLs","
                         <strong class=""colorRed>Attention !</strong> Lorsque le code du magasin est utilisé dans les URL"
 "
                         Base currency is used for all online payment transactions. The base currency scope is defined by the catalog price scope (""Catalog"" > ""Price"" > ""Catalog Price Scope"").
                     ","
                         La devise de base est utilisée pour toutes les transactions de paiement en ligne. Sa portée est définie par la portée des prix du catalogue (« Catalogue » > « Prix » > « Portée des prix du catalogue »).
+                    "
+"
+                        Determines how long a user is locked out if they reach the threshold defined above.
+                        Please enter at least 120 and at most 1800 (30 minutes).
+                    ","
+                        Durée du blocage d’un utilisateur qui atteint le seuil défini ci-dessus. Saisissez une valeur comprise entre 120 et 1800 (30 minutes).
+                    "
+"
+                        Determines how many times a user can try to complete the 2FA process before being temporarily locked out.
+                    ","
+                        Nombre de tentatives accordées à un utilisateur pour terminer la 2FA avant un blocage temporaire.
+                    "
+"
+                        Enter API key to use the Map content type. <a href=""https://developers.google.com/maps/documentation/javascript/get-api-key"" target=""_blank"">Get API Key</a>.
+                    ","
+                        Saisissez la clé d’API pour utiliser le type de contenu Carte. <a href=""https://developers.google.com/maps/documentation/javascript/get-api-key"" target=""_blank"">Obtenir une clé d’API</a>.
+                    "
+"
+                        From 0.0 to 1.0, where 1.0 is very likely a good interaction, and 0.0 is very likely a bot.<br />
+                        For more details, see the official documentation
+                        <a target=""_blank"" href=""https://developers.google.com/recaptcha/docs/v3#interpreting_the_score"">Interpreting the score</a>.
+                ","
+                        De 0.0 à 1.0 : 1.0 correspond très probablement à une interaction légitime, 0.0 très probablement à un robot.<br /> Pour plus de détails, consultez la documentation officielle <a target=""_blank"" href=""https://developers.google.com/recaptcha/docs/v3#interpreting_the_score"">Interpreting the score</a>.
+                "
+"
+                        Grid size determines the default number of columns available.
+                    ","
+                        La taille de la grille détermine le nombre de colonnes disponibles par défaut.
+                    "
+"
+                        Includes advanced tools to design page layouts, add Magento content (Product and Category data, CMS content and Blocks), and format text.<br /><br />For Product Attributes — Page Builder can be selected as the “input type” to design layouts and create content.
+                    ","
+                        Comprend des outils avancés pour concevoir des mises en page, ajouter du contenu Magento (données de produits et de catégories, contenus et blocs CMS) et mettre en forme le texte.<br /><br />Pour les attributs de produit, Page Builder peut être choisi comme « type de saisie » pour concevoir des mises en page et créer du contenu.
                     "
 "
                         List of layout files with an update handle ""selectable""
@@ -134,9 +209,40 @@
                         Pour plus d’informations, consultez la documentation Magento
                     "
 "
+                        Logo for HTML documents only. If empty, default will be used.<br />(jpeg, gif, png)
+                    ","
+                        Logo des documents HTML uniquement. S’il est vide, le logo par défaut est utilisé.<br />(jpeg, gif, png)
+                    "
+"
+                        Maximum grid size determines the maximum amount of columns available.
+                    ","
+                        La taille maximale de la grille détermine le nombre maximal de colonnes disponibles.
+                    "
+"
                         Merchants need to apply to PayPal for enabling billing agreements feature. Do not enable this option until PayPal confirms that billing agreements are enabled for your merchant account.
                     ","
                         Les marchands doivent demander à PayPal l’activation des accords de facturation. N’activez pas cette option avant que PayPal ait confirmé leur activation pour votre compte marchand.
+                    "
+"
+                        Optional. Forces the widget to render in a specific language. Auto-detects the user's language if unspecified. See
+                        <a target=""_blank"" href=""https://developers.google.com/recaptcha/docs/language"">supported Language Codes</a>.
+                ","
+                        Facultatif. Force l’affichage du widget dans une langue donnée ; sans valeur, la langue de l’utilisateur est détectée automatiquement. Voir les <a target=""_blank"" href=""https://developers.google.com/recaptcha/docs/language"">codes de langue pris en charge</a>.
+                "
+"
+                        Paste the Google Maps style JSON code here to change the look and feel of the Map content type. <a href=""https://mapstyle.withgoogle.com/"" target=""_blank"">Create Map Style</a>.
+                    ","
+                        Collez ici le code JSON de style Google Maps pour modifier l’apparence du type de contenu Carte. <a href=""https://mapstyle.withgoogle.com/"" target=""_blank"">Créer un style de carte</a>.
+                    "
+"
+                        Please use only letters (a-z or A-Z) or numbers (0-9) in this field. No spaces or other characters are allowed.<br />Similar looking characters (e.g. ""i"", ""l"", ""1"") decrease chance of correct recognition by customer.
+                    ","
+                        N’utilisez que des lettres (a-z ou A-Z) ou des chiffres (0-9) dans ce champ, sans espace ni autre caractère.<br />Les caractères qui se ressemblent (par exemple « i », « l », « 1 ») réduisent les chances que le client les reconnaisse.
+                    "
+"
+                        Preview Page Builder content on product and category editing pages. Setting to ""No"" can improve performance in case several attributes are editable by Page Builder.
+                    ","
+                        Affiche un aperçu du contenu Page Builder sur les pages de modification des produits et des catégories. Le réglage « Non » peut améliorer les performances si plusieurs attributs sont modifiables avec Page Builder.
                     "
 "
                         Semicolon (;) separated values.<br/>Leave empty for open text field.
@@ -156,6 +262,16 @@
                     ","
                         Cet e-mail est envoyé à la place de l’e-mail de bienvenue par défaut, si le client a été créé sans mot de passe. <br /><br />
                         Le modèle d’e-mail est choisi selon la hiérarchie des thèmes lorsque l’option « Par défaut » est sélectionnée.
+                    "
+"
+                        We strongly recommend to enable a <a href=""https://experienceleague.adobe.com/docs/commerce-admin/systems/security/captcha/security-google-recaptcha.html"" target=""_blank"">CAPTCHA solution</a> alongside enabling ""Email to a Friend"" to ensure abuse of this feature does not occur.
+                    ","
+                        Nous recommandons vivement d’activer une <a href=""https://experienceleague.adobe.com/docs/commerce-admin/systems/security/captcha/security-google-recaptcha.html"" target=""_blank"">solution CAPTCHA</a> en même temps que « Envoyer à un ami », pour éviter les abus de cette fonction.
+                    "
+"
+                        Your default logo will be used in PDF and HTML documents.<br />(jpeg, tiff, png) If your pdf image is distorted, try to use larger file-size image.
+                    ","
+                        Votre logo par défaut sera utilisé dans les documents PDF et HTML.<br />(jpeg, tiff, png) Si l’image du PDF est déformée, essayez une image plus grande.
                     "
 "
                     <a href=""https://financing.paypal.com/ppfinportal/content/whyUseFinancing"" target=""_blank"">Why Advertise Financing?</a><br/>
@@ -216,6 +332,11 @@
                         Utilisez les bannières gratuites de PayPal pour présenter le financement PayPal Credit&#174; comme moyen de paiement lorsque vos clients paient avec PayPal.
                         Le programme publicitaire PayPal génère des achats supplémentaires et augmente le panier moyen des consommateurs de 15%
                         ou plus. <a href=""https://financing.paypal.com/ppfinportal/content/forrester"" target=""_blank"">Voir les détails</a>.
+                "
+"
+                    Please note that these settings apply to individual items in the cart, not to the entire cart.
+                ","
+                    Ces réglages s’appliquent à chaque article du panier, pas au panier entier.
                 "
 "
                     See PayPal Feature Support details and list of supported regions
@@ -313,6 +434,8 @@
 "%name,","Bonjour %name,"
 "%status (%count in backlog)","%status (%count en attente)"
 "%user_name, you now have access to Adobe Commerce","%user_name, vous avez maintenant accès à Adobe Commerce"
+"(ex. AW-XXXXXXXX)","(par exemple AW-XXXXXXXX)"
+"(ex. G-XXXXXXXX)","(par exemple G-XXXXXXXX)"
 "**Adobe technical support is available for eligible Adobe Commerce and Magento Open Source customers. Please reach out to your Adobe Commerce or Payment Services representative to learn more.","**Le support technique Adobe est disponible pour les clients Adobe Commerce et Magento Open Source éligibles. Contactez votre représentant Adobe Commerce ou Payment Services pour en savoir plus."
 "*Learn more about L2/L3 processing eligibility in Experience League or reach out to your Adobe Commerce or Payment Services representative to learn more.","*En savoir plus sur l’éligibilité au traitement L2/L3 sur Experience League ou auprès de votre représentant Adobe Commerce ou Payment Services."
 ", and then scroll down to the fees link to see the specific rates for your country.",", puis faites défiler jusqu’au lien des frais pour voir les tarifs applicables dans votre pays."
@@ -324,6 +447,8 @@
 "255 by default. Max - 10000","255 par défaut. Maximum : 10 000"
 "2FA - U2F key device registration","2FA - enregistrement d’une clé U2F"
 "2FA - U2F key verification","2FA - vérification de la clé U2F"
+"2FA Configuration Required by User","Configuration 2FA demandée par l’utilisateur"
+"2FA Configuration Required for the Application","Configuration 2FA requise pour l’application"
 "2FA Unavailable. Confirm Duo client/secret/host values are correct","2FA indisponible. Vérifiez les valeurs client, secret et hôte de Duo"
 "2FA configuration required for %name","Configuration 2FA requise pour %name"
 "2FA is already configured for the user.","La 2FA est déjà configurée pour cet utilisateur."
@@ -343,6 +468,8 @@
     <a href=""hhttps://experienceleague.adobe.com/docs/commerce-operations/release/notes/overview.html""
     target=""_blank"">les informations de version DevDocs</a>.
     </p>]]>"
+"<a href=""https://docs.magento.com/user-guide/catalog/search-elasticsearch.html"">Learn more</a> about valid syntax.","<a href=""https://docs.magento.com/user-guide/catalog/search-elasticsearch.html"">En savoir plus</a> sur la syntaxe valide."
+"<a href=""https://experienceleague.adobe.com/docs/commerce-admin/catalog/catalog/search/search-configuration.html"">Learn more</a> about valid syntax.","<a href=""https://experienceleague.adobe.com/docs/commerce-admin/catalog/catalog/search/search-configuration.html"">En savoir plus</a> sur la syntaxe valide."
 "<p>Advanced Reporting in included,
                     free of charge, in your Magento software. When you opt out, we collect no product, order, and
                     customer data to generate our dynamic reports.</p><p>To opt in later: You can always turn on Advanced
@@ -357,6 +484,7 @@
 "<strong class=""colorRed"">Warning!</strong> Turning this option off will result in permanent removal of category/product URL rewrites without an ability to restore them.","<strong class=""colorRed"">Attention !</strong> Désactiver cette option supprime définitivement les réécritures d’URL des catégories et produits, sans possibilité de les restaurer."
 "<strong class=""colorRed"">Warning!</strong> When using Store Code in URLs, in some cases system may not work properly if URLs without Store Codes are specified in the third-party services (e.g. PayPal etc.).","<strong class=""colorRed"">Attention !</strong> Lorsque le code du magasin est utilisé dans les URL, le système peut mal fonctionner si des URL sans code de magasin sont indiquées dans des services tiers (par ex. PayPal)."
 "<strong class=""colorRed"">Warning</strong>:  Do not set to ""No"". User security could be compromised.","<strong class=""colorRed"">Attention</strong> : ne réglez pas sur « Non ». La sécurité des utilisateurs pourrait être compromise."
+"<strong style=""color:red"">Warning!</strong> Database media storage will be ignored if remote storage is enabled.","<strong style=""color:red"">Attention !</strong> Le stockage des médias en base de données est ignoré si le stockage distant est activé."
 "<strong>Buyer Country</strong> field value will only be used in Sandbox Environment to simulate the buyer experience at front-end.","La valeur du champ <strong>Pays de l’acheteur</strong> n’est utilisée qu’en environnement Sandbox, pour simuler l’expérience d’achat sur la boutique."
 "A Header is too large to fit in the segment!","L’en-tête est trop grand pour tenir dans le segment !"
 "A [y]es or [n]o selection needs to be made. Select and try again.","Vous devez répondre [y] (oui) ou [n] (non). Faites votre choix et réessayez."
@@ -393,6 +521,9 @@
 "Accepted values: 0px - 32px.","Valeurs acceptées : 0px - 32px."
 "Accepted values: 13px - 24px.","Valeurs acceptées : 13px - 24px."
 "Accepted values: 1px - 5px.<br/> Note that PayPal will increment this by 1px so rendered borders will be 2px - 6px.","Valeurs acceptées : 1px - 5px.<br/> PayPal ajoute 1px, les bordures affichées vont donc de 2px à 6px."
+"Accepted values: 1px - 5px.<br/> Note that PayPal will increment this by 1px so rendered borders will be 2px - 6px.
+                                ","Valeurs acceptées : de 1px à 5px.<br/> PayPal y ajoute 1px : les bordures affichées font donc de 2px à 6px.
+                                "
 "Access","Accès"
 "Acknowledgements","Remerciements"
 "Action ""%1"" is not supported.","L’action « %1 » n’est pas prise en charge."
@@ -408,6 +539,7 @@
 "Add New Stock","Ajouter un stock"
 "Add New Tag","Ajouter une étiquette"
 "Add Reason","Ajouter un motif"
+"Add new value","Ajouter une valeur"
 "Add product of type","Ajouter un produit de type"
 "Add the following parameter to the URL to show template hints ?templatehints=[parameter_value]","Ajoutez ce paramètre à l’URL pour afficher les repères de gabarits : ?templatehints=[valeur_du_parametre]"
 "Add to address book","Ajouter au carnet d’adresses"
@@ -416,6 +548,7 @@
 "Adding link in both content and outer element is not allowed.","Il est interdit d’ajouter un lien à la fois dans le contenu et dans l’élément externe."
 "Adding link in outer element and widget in content is not allowed.","Il est interdit d’ajouter un lien dans l’élément externe et un widget dans le contenu."
 "Adding widget in content and link in outer element is not allowed.","Il est interdit d’ajouter un widget dans le contenu et un lien dans l’élément externe."
+"Additional payment solutions:","Autres solutions de paiement :"
 "Additionally Show Order Total Without Tax","Afficher aussi le total de la commande hors taxes"
 "Address ""id"" value must be specified","La valeur « id » de l’adresse doit être renseignée"
 "Address Data","Données d’adresse"
@@ -423,9 +556,11 @@
 "Admin 2 columns with left bar","Administration, 2 colonnes avec barre à gauche"
 "Admin > Create Order","Admin > Créer une commande"
 "Admin Default","Valeur par défaut de l’administration"
+"Admin Forgot Password","Mot de passe oublié (administration)"
 "Admin GraphQl Server","Serveur GraphQL de l’administration"
 "Admin Grids","Grilles de l’administration"
 "Admin ID","ID administrateur"
+"Admin Login","Connexion à l’administration"
 "Admin Panel","Panneau d’administration"
 "Admin Usage","Utilisation de l’administration"
 "Admin Usage Notification","Notification d’utilisation de l’administration"
@@ -483,6 +618,8 @@
 "An amount of %1 will be captured after being approved at the payment gateway.","Un montant de %1 sera capturé après approbation par la passerelle de paiement."
 "An array expected: %1","Tableau attendu : %1"
 "An associative key can't be the same as its parent associative key. Verify and try again.","Une clé associative ne peut pas être identique à sa clé associative parente. Vérifiez et réessayez."
+"An asynchronous queue manager must be configured","Un gestionnaire de file d’attente asynchrone doit être configuré"
+"An asynchronous queue manager must be configured for async mode.","Un gestionnaire de file d’attente asynchrone doit être configuré pour le mode asynchrone."
 "An attribute set named ""%1"" already exists.","Un jeu d’attributs nommé « %1 » existe déjà."
 "An element with a ""%1"" ID already exists.","Un élément d’ID « %1 » existe déjà."
 "An element with a ""%1"" ID is already defined.","Un élément d’ID « %1 » est déjà défini."
@@ -547,6 +684,7 @@
 "Apply %1?","Appliquer %1 ?"
 "Apply Template","Appliquer le modèle"
 "Apply transliteration for product URL","Appliquer la translittération aux URL de produit"
+"Applying coupon code","Application d’un bon de réduction"
 "Are You Sure You Want to Turn Off Page Builder?","Voulez-vous vraiment désactiver Page Builder ?"
 "Are code not set","Code de zone non défini"
 "Are you sure you want to apply this template? Applying the template will remove all existing content within Page Builder.","Voulez-vous vraiment appliquer ce modèle ? Il remplacera tout le contenu existant dans Page Builder."
@@ -608,6 +746,7 @@
 "Attribute with attributeCode ""%1"" does not exist.","L’attribut de code « %1 » n’existe pas."
 "Attribute with id ""%1"" does not exist.","L’attribut d’ID « %1 » n’existe pas."
 "AttributeSet with id ""%1"" does not exist.","Le jeu d’attributs d’ID « %1 » n’existe pas."
+"Auth","Authentification"
 "Authentication Failed. Please try again with another form of payment.","Échec de l’authentification. Veuillez réessayer avec un autre moyen de paiement."
 "Authentication Failed. Your card issuer cannot authenticate this card. Please select another card or form of payment to complete your purchase.","Échec de l’authentification : l’émetteur de votre carte ne peut pas l’authentifier. Choisissez une autre carte ou un autre moyen de paiement pour finaliser votre achat."
 "Authentication keys are missing.","Les clés d’authentification sont manquantes."
@@ -616,7 +755,9 @@
 "Authorized amount of %1.","Montant autorisé : %1."
 "Authorized amount of %1. Order is suspended as its authorizing amount %1 is suspected to be fraudulent.","Montant autorisé : %1. La commande est suspendue car le montant autorisé %1 est suspecté de fraude."
 "Auto-Detection (default)","Détection automatique (par défaut)"
+"Automated Export System/International Transaction Number. For international shipment outside US.","Numéro AES/ITN (Automated Export System / International Transaction Number). Pour les envois internationaux hors des États-Unis."
 "Automatically Invoice All Items","Facturer automatiquement tous les articles"
+"Automatically synchronize inventory data according to the catalog changes.","Synchronise automatiquement les données d’inventaire selon les modifications du catalogue."
 "Autoplay","Lecture automatique"
 "Autoplay Speed","Vitesse de lecture automatique"
 "Available Sources","Sources disponibles"
@@ -662,6 +803,7 @@
 "Bulk operation was successful: %count unassignments.","Opération en masse réussie : %count désaffectations."
 "Bulk source assignment","Affectation de sources en masse"
 "Bulk source unassignment","Désaffectation de sources en masse"
+"Bundle Product","Produit packagé"
 "Bundle product itself","Le produit groupé lui-même"
 "Bundle product options","Options du produit groupé"
 "Button","Bouton"
@@ -708,6 +850,7 @@
 "Cancel Order","Annuler la commande"
 "Cancel order","Annuler la commande"
 "CancelOrderInput is missing.","CancelOrderInput est manquant."
+"Cancellation key email for guest order","Clé d’annulation d’une commande invité"
 "Cannot acquire a lock.","Impossible d’obtenir un verrou."
 "Cannot add product to cart","Impossible d’ajouter le produit au panier"
 "Cannot add product without stock to wishlist.","Impossible d’ajouter à la liste d’envies un produit sans stock."
@@ -782,16 +925,21 @@
 "Centered","Centré"
 "Challenge timeout.","Délai du challenge dépassé."
 "Change Input Type","Changer le type de saisie"
+"Change password","Changement de mot de passe"
 "Changes you made to the cart will not be saved.","Les modifications apportées au panier ne seront pas enregistrées."
 "Changing the Input Type may result in product data loss. Proceed with caution.","Changer le type de saisie peut entraîner une perte de données produit. Procédez avec prudence."
 "Check input params.","Vérifiez les paramètres d’entrée."
 "Checkout Payment Step","Étape de paiement de la commande"
+"Checkout Section","Section Paiement"
+"Checkout/Placing Order","Paiement / validation de la commande"
 "Child items may not be updated.","Les articles enfants ne peuvent pas être mis à jour."
 "Child process failed with message: %1","Le processus enfant a échoué avec le message : %1"
+"Choosing yes will be used subtotal after discount, otherwise only subtotal will be used.","Avec « Oui », le sous-total après remise est utilisé ; sinon, le sous-total seul."
 "Circular dependency references from '%indexerId' to '%relatedIndexerId'.","Dépendance circulaire de « %indexerId » vers « %relatedIndexerId »."
 "Clear Search","Effacer la recherche"
 "Click <a href=""%1"">here</a> if nothing has happened","Cliquez <a href=""%1"">ici</a> s’il ne se passe rien"
 "Click here or drag and drop to add files.","Cliquez ici ou glissez-déposez pour ajouter des fichiers."
+"Click to edit","Cliquer pour modifier"
 "Client Id","ID client"
 "Client Secret","Secret client"
 "Close Full Screen","Quitter le plein écran"
@@ -823,6 +971,7 @@
 "Condition have to implement IsProductSalableForRequestedQtyInterface.","La condition doit implémenter IsProductSalableForRequestedQtyInterface."
 "Condition have to implement IsProductSalableInterface.","La condition doit implémenter IsProductSalableInterface."
 "Condition must implement %1","La condition doit implémenter %1"
+"Configurable Product","Produit configurable"
 "Configuration Email URL for Web API","URL de l’e-mail de configuration pour l’API Web"
 "Configuration Exception Message","Message de l’exception de configuration"
 "Configuration changes will be applied by consumer soon.","Les modifications de configuration seront bientôt appliquées par le consommateur."
@@ -867,6 +1016,7 @@
 "Contain","Contenir"
 "Contained","Contenu dans le conteneur"
 "Content HTML contains restricted elements. %1","Le HTML du contenu contient des éléments interdits. %1"
+"Content Security Policy (CSP)","Politique de sécurité du contenu (CSP)"
 "Content Status","Statut du contenu"
 "Content Type","Type de contenu"
 "Content encryption algorithm for JWEs","Algorithme de chiffrement du contenu des JWE"
@@ -1020,13 +1170,17 @@
 "Create attributes process failed: %error_message","Échec de la création des attributs : %error_message"
 "Create folder","Créer un dossier"
 "Create low quantity notification","Créer une notification de stock faible"
+"Create user","Création de compte"
 "Created For","Créé pour"
 "Created indexer handler must be instance of %1.","Le gestionnaire d’indexeur créé doit être une instance de %1."
 "Creating product reviews are not currently available.","La création d’avis produit n’est pas disponible pour le moment."
 "Credentials type not set","Type d’identifiants non défini"
 "Credit Memo Date","Date de l’avoir"
 "Credit Memo Information","Informations sur l’avoir"
+"Credit Memo Update","Mise à jour d’avoir"
+"Credit Memo Update for Guest","Mise à jour d’avoir (invité)"
 "CreditCard Vault is not available.","Le coffre CreditCard n’est pas disponible."
+"Cron Error Warning","Alerte d’erreur cron"
 "Currency ""%1"" not found","Devise « %1 » introuvable"
 "Currency not allowed for store %1","Devise non autorisée pour le magasin %1"
 "Current implementation not supported this type (%1) of backup.","L’implémentation actuelle ne prend pas en charge ce type (%1) de sauvegarde."
@@ -1036,6 +1190,7 @@
 "Custom layout update text cannot be changed, only removed","Le texte de mise à jour de mise en page personnalisée ne peut pas être modifié, seulement supprimé"
 "Custom processor for field ""%1"" is absent.","Le processeur personnalisé du champ « %1 » est absent."
 "Custom processor must implement ""%1"".","Le processeur personnalisé doit implémenter « %1 »."
+"Customer Addresses","Adresses des clients"
 "Customer JWT Expires In","Expiration du JWT des clients"
 "Customer Registration ID (CRID)","ID d’enregistrement client (CRID)"
 "Customer does not exist","Le client n’existe pas"
@@ -1043,6 +1198,8 @@
 "Customer must be logged","Le client doit être connecté"
 "Customer with ID %1 does not exist.","Le client d’ID %1 n’existe pas."
 "Customer with this ID no longer exists.","Le client de cet ID n’existe plus."
+"Customers Main File","Fichier principal des clients"
+"Customers and Addresses (single file)","Clients et adresses (fichier unique)"
 "Customized pricing and L2/L3 processing support available*","Tarification personnalisée et traitement L2/L3 disponibles*"
 "DHL Type","Type DHL"
 "Dark","Sombre"
@@ -1098,7 +1255,9 @@
 "Disable Page Cache For Admin User","Désactiver le cache de page pour l’utilisateur administrateur"
 "Disable selected sources ?","Désactiver les sources sélectionnées ?"
 "Disable session","Désactiver la session"
+"Disabled by default for security reasons.","Désactivé par défaut pour des raisons de sécurité."
 "Disabled for default stock","Désactivé pour le stock par défaut"
+"Disabling inventory check skips pre validation of cart item data.","Désactiver le contrôle d’inventaire supprime la prévalidation des données des articles du panier."
 "Disconnect from the currently connected account?","Se déconnecter du compte actuellement connecté ?"
 "Discount amount is distributed among subtotal and shipping amount. Cases when multiple discounts applied to shipping amount are not supported. The option is going to be removed in future releases.","Le montant de la remise est réparti entre le sous-total et les frais d’expédition. Les remises multiples appliquées aux frais d’expédition ne sont pas prises en charge. Cette option sera supprimée dans une prochaine version."
 "Discount amount is distributed among subtotal and shipping amount. Cases when multiple discounts applied to shipping amount are not supported. The option is going to be removed in future releases.ly","Le montant de la remise est réparti entre le sous-total et les frais d’expédition. Les remises multiples appliquées aux frais d’expédition ne sont pas prises en charge. Cette option sera supprimée dans une prochaine version."
@@ -1112,6 +1271,7 @@
 "Do not show this again","Ne plus afficher"
 "Don't Allow","Ne pas autoriser"
 "Dotted","Pointillés"
+"Downloadable Product","Produit téléchargeable"
 "Drag Row, Columns, Tabs, Block, Dynamic Block or HTML Code here","Faites glisser ici une rangée, des colonnes, des onglets, un bloc, un bloc dynamique ou du code HTML"
 "Drag content types or columns here","Faites glisser ici des types de contenu ou des colonnes"
 "Drag image here","Faites glisser l’image ici"
@@ -1122,6 +1282,7 @@
 "DropOff at Fedex Location","Dépôt dans un point FedEx"
 "Duo Auth URL created successfully.","URL d’authentification Duo créée avec succès."
 "ERROR","ERREUR"
+"Each item in the shipment, classified under Schedule B Export Codes (available at www.census.gov/foreign-trade/schedules/b), is valued at $2,500 or less, and no export license is required. If the shipment, regardless of value, is destined for Canada without requiring an export license, no further action is needed. Otherwise, the AESITN field must be filled with the appropriate AES/ITN.","Chaque article de l’envoi, classé selon les codes d’exportation Schedule B (disponibles sur www.census.gov/foreign-trade/schedules/b), vaut 2 500 $ ou moins, et aucune licence d’exportation n’est requise. Si l’envoi, quelle que soit sa valeur, part vers le Canada sans licence d’exportation, rien d’autre n’est nécessaire. Sinon, le champ AESITN doit contenir l’AES/ITN approprié."
 "Each type of goods in the shipment under certain value or less according to the
                         <a href=""%1"" target=""_blank"">Schedule B Export Codes</a>
                         and the shipment must not require an export license. If any item exceeds this value,
@@ -1211,8 +1372,10 @@
 "Enable selected sources ?","Activer les sources sélectionnées ?"
 "Enable sending L2 L3 Data to Payments Service (Not visible in Admin UI)","Activer l’envoi des données L2 L3 à Payments Service (non visible dans l’administration)"
 "Enable sending Paypal Line Items","Activer l’envoi des lignes de commande PayPal"
+"Enable/Disable Product EAV indexer to improve indexation speed. Make sure that indexer is not used by 3rd party extensions.","Active ou désactive l’indexeur EAV des produits pour accélérer l’indexation. Vérifiez qu’aucune extension tierce n’utilise cet indexeur."
 "Enabled Admin Adobe Ims","Admin Adobe IMS activé"
 "Enabled Adobe Stock","Adobe Stock activé"
+"Enabling this setting will allow unauthenticated users to query if an e-mail address is already associated with a customer account. This can be used to enhance the checkout workflow for guests that do not realize they already have an account but comes at the cost of exposing information to unauthenticated users.","Ce réglage permet à un visiteur non connecté de savoir si une adresse e-mail est déjà associée à un compte client. Il facilite le paiement des invités qui ignorent avoir déjà un compte, mais expose cette information à des utilisateurs non authentifiés."
 "Encryption","Chiffrement"
 "Encryption algorithm for JWT content to be used when JWE algorithm is selected","Algorithme de chiffrement du contenu JWT utilisé lorsque l’algorithme JWE est sélectionné"
 "Encryption key must be 32 character string without any white space.","La clé de chiffrement doit être une chaîne de 32 caractères sans espace."
@@ -1226,7 +1389,10 @@
 "Enter fractional number from -1.0 to 2.0.","Saisissez un nombre décimal de -1.0 à 2.0."
 "Enter latitude","Saisissez la latitude"
 "Enter longitude","Saisissez la longitude"
+"Enter new option","Saisissez une nouvelle option"
 "Enter the Cookie Lifetime in seconds.","Saisissez la durée de vie du cookie en secondes."
+"Enter the maximum height of an image in pixels.","Saisissez la hauteur maximale d’une image, en pixels."
+"Enter the maximum width of an image in pixels.","Saisissez la largeur maximale d’une image, en pixels."
 "Enter your billing address to get a tax estimate.","Saisissez votre adresse de facturation pour obtenir une estimation des taxes."
 "Enter your destination to get a shipping estimate.","Saisissez votre destination pour obtenir une estimation des frais d’expédition."
 "Entity ""%entity"" could not be found.","Entité « %entity » introuvable."
@@ -1329,6 +1495,7 @@
 "Finish and Enable Payment Methods","Terminer et activer les moyens de paiement"
 "Finished Successfully","Terminé avec succès"
 "Finished with Failure","Terminé en échec"
+"Fixer.io (legacy)","Fixer.io (ancienne version)"
 "Focus Border Color","Couleur de la bordure au focus"
 "Folder path parameter is required.","Le paramètre du chemin de dossier est obligatoire."
 "Folder paths parameter is required.","Le paramètre des chemins de dossier est obligatoire."
@@ -1343,6 +1510,8 @@
 "For SMTP and Windows server only.","Pour SMTP et serveur Windows uniquement."
 "For Type ""Local Server"" use relative path to &lt;Magento root directory&gt;/var/import/images, e.g. <i>product_images</i>, <i>import_images/batch1</i>.<br><br>For example, in case <i>product_images</i>, files should be placed into <i>&lt;Magento root directory&gt;/var/import/images/product_images</i> folder.","Pour le type « Serveur local », utilisez un chemin relatif à &lt;dossier racine de Magento&gt;/var/import/images, par ex. <i>product_images</i>, <i>import_images/batch1</i>.<br><br>Par exemple, pour <i>product_images</i>, placez les fichiers dans le dossier <i>&lt;dossier racine de Magento&gt;/var/import/images/product_images</i>."
 "For better performance max value allowed is 250,000. Set 0 to disable it.","Pour de meilleures performances, la valeur maximale autorisée est 250 000. Mettre 0 pour désactiver."
+"Forgot Admin Password","Mot de passe administrateur oublié"
+"Forgot password","Mot de passe oublié"
 "Form ""%form"" could not be found.","Formulaire « %form » introuvable."
 "Fraud Management Filters","Filtres de gestion de la fraude"
 "From 0.0 to 1.0, where 1.0 is very likely a good interaction, and 0.0 is very likely a bot.<br />
@@ -1364,6 +1533,7 @@
 "Gateway REST URL","URL REST de la passerelle"
 "General Configuration","Configuration générale"
 "Generate ""category/product"" URL Rewrites","Générer les réécritures d’URL « catégorie/produit »"
+"Geocoding API and Distance Matrix API must enabled in your Google API key to support this feature.","Les API Geocoding et Distance Matrix doivent être activées dans votre clé d’API Google pour cette fonction."
 "Get","Obtenir"
 "Get User Profile","Obtenir le profil utilisateur"
 "Get related images finished successfully","Récupération des images associées terminée"
@@ -1396,6 +1566,7 @@
 "Grid size determines the maximum number of columns available.","La taille de grille détermine le nombre maximal de colonnes disponibles."
 "Groove","Rainure"
 "Group was not found","Groupe introuvable"
+"Grouped Product","Produit groupé"
 "Guest checkout is not allowed. Register a customer account or login with existing one.","La commande invité n’est pas autorisée. Créez un compte client ou connectez-vous à votre compte."
 "Guest customers aren't allowed to add product reviews.","Les clients invités ne peuvent pas ajouter d’avis produit."
 "Guest email for cart is missing.","L’e-mail invité du panier est manquant."
@@ -1408,6 +1579,7 @@
 "HTML is invalid","Le HTML est invalide"
 "Handles params size","Taille des paramètres de handles"
 "Handles params size. For better performance use handles parameter size between 50 and 100.","Taille des paramètres de handles. Pour de meilleures performances, utilisez une taille comprise entre 50 et 100."
+"Handles params size. For better performance use handles parameter size between 50 and 100. ","Taille des paramètres de handles. Pour de meilleures performances, utilisez une taille comprise entre 50 et 100. "
 "Heading","Titre"
 "Heading Text","Texte du titre"
 "Heading Type","Type de titre"
@@ -1428,6 +1600,9 @@
 "Identity Verification","Vérification d’identité"
 "Identity Verified with Adobe IMS","Identité vérifiée avec Adobe IMS"
 "Identity type not found","Type d’identité introuvable"
+"If 'Automatically Invoice All Items' is set to 'Yes', the order is placed in 'Processing' state.","Si « Facturer automatiquement tous les articles » est réglé sur « Oui », la commande passe à l’état « En cours »."
+"If empty, Default Report URI for admin area will be used.","Si ce champ est vide, l’URI de signalement par défaut de l’administration est utilisée."
+"If empty, Default Report URI for storefront will be used.","Si ce champ est vide, l’URI de signalement par défaut de la boutique est utilisée."
 "If enabled, a badge will be displayed in every page.","Si activé, un badge s’affiche sur chaque page."
 "If not specified, Default Country from General Config will be used","Si non indiqué, le pays par défaut de la configuration générale est utilisé"
 "If not specified, Default Country from General Config will be used.","Si non indiqué, le pays par défaut de la configuration générale est utilisé."
@@ -1582,6 +1757,8 @@
 "Invisible Badge Position","Position du badge invisible"
 "Invoice # %1","Facture n° %1"
 "Invoice Information","Informations sur la facture"
+"Invoice Update","Mise à jour de facture"
+"Invoice Update for Guest","Mise à jour de facture (invité)"
 "Is Enabled","Est activé"
 "Isolated Assets","Éléments détourés"
 "Isolated Only","Détourés uniquement"
@@ -1612,6 +1789,8 @@
 "Light","Clair"
 "Light Theme","Thème clair"
 "Limit Number of Products in Grid","Limiter le nombre de produits dans la grille"
+"Limit how many entities (orders/shipments/etc) will be processed during one cron run.","Nombre maximal d’entités (commandes, livraisons, etc.) traitées à chaque exécution du cron."
+"Limit the maximum session size in bytes. Use 0 to disable.","Taille maximale de la session, en octets. 0 pour désactiver la limite."
 "Limit total number of products in grid collection if their number is greater than this value. Minimum value: 20000.","Limiter le nombre total de produits de la collection de la grille s’il dépasse cette valeur. Valeur minimale : 20000."
 "Limit total number of products in grid collection.","Limiter le nombre total de produits de la collection de la grille."
 "Line Color","Couleur de la ligne"
@@ -1630,6 +1809,7 @@
 "Logged In","Connecté"
 "Login as Customer","Connexion en tant que client"
 "Login as Customer Log","Journal Connexion en tant que client"
+"Login as Customer Section","Section Connexion en tant que client"
 "Login as Customer Settings","Paramètres Connexion en tant que client"
 "Login as Customer assistance is disabled for this Customer.","L’assistance Connexion en tant que client est désactivée pour ce client."
 "Login as Customer checkbox tooltip","Infobulle de la case Connexion en tant que client"
@@ -1741,8 +1921,18 @@
 "Nested widgets are not allowed","Les widgets imbriqués ne sont pas autorisés"
 "Nesting ""OR"" node type not supported","Les nœuds « OR » imbriqués ne sont pas pris en charge"
 "Never Show","Ne jamais afficher"
+"New Account Confirmation Key","Nouveau compte : clé de confirmation"
+"New Account Confirmed","Nouveau compte confirmé"
+"New Account Without Password","Nouveau compte sans mot de passe"
+"New AdminAdobeIMS Admin Created","Nouvel administrateur Adobe IMS créé"
+"New Credit Memo","Nouvel avoir"
+"New Credit Memo for Guest","Nouvel avoir (invité)"
+"New Invoice for Guest","Nouvelle facture (invité)"
+"New Order for Guest","Nouvelle commande (invité)"
+"New Shipment for Guest","Nouvelle livraison (invité)"
 "New Source","Nouvelle source"
 "New Stock","Nouveau stock"
+"New User Notification","Notification de nouvel utilisateur"
 "New User Notification Template","Modèle de notification de nouvel utilisateur"
 "New product data is added to existing product data entries in the database. All fields except SKU can be updated.","Les nouvelles données produit sont ajoutées aux entrées existantes de la base. Tous les champs sauf le SKU peuvent être mis à jour."
 "Newest first","Plus récents d’abord"
@@ -1848,6 +2038,8 @@
 "Order Ready For Pickup Email Template for Guest","Modèle d’e-mail « Commande prête à être retirée » pour les invités"
 "Order Ready For Pickup in Store","Commande prête à être retirée en magasin"
 "Order Save API","API d’enregistrement des commandes"
+"Order Update","Mise à jour de commande"
+"Order Update for Guest","Mise à jour de commande (invité)"
 "Order already closed, complete, cancelled or on hold","Commande déjà clôturée, terminée, annulée ou en attente"
 "Order cancellation","Annulation de commande"
 "Order cancellation is not enabled for requested store.","L’annulation de commande n’est pas activée pour le magasin demandé."
@@ -1855,6 +2047,8 @@
 "Order cancellation reasons","Motifs d’annulation de commande"
 "Order cancellation through GraphQL","Annulation de commande via GraphQL"
 "Order grand total (%1 %2) does not match the Payment Services authorized amount (%3 %4). Please refund in your PayPal portal and create a new order.","Le montant global de la commande (%1 %2) ne correspond pas au montant autorisé par Payment Services (%3 %4). Remboursez depuis votre portail PayPal et créez une nouvelle commande."
+"Order is Ready for Pickup","Commande prête à être retirée"
+"Order is Ready for Pickup For Guest","Commande prête à être retirée (invité)"
 "Order is missing and can not be authorized. Try again later.","La commande est introuvable et ne peut pas être autorisée. Réessayez plus tard."
 "Order is missing and can not be captured. Try again later.","La commande est introuvable et ne peut pas être capturée. Réessayez plus tard."
 "Order is suspended as an account verification transaction is suspected to be fraudulent.","La commande est suspendue : une transaction de vérification de compte est suspectée de fraude."
@@ -1919,8 +2113,10 @@
 "PayPal gateway has rejected request.","La passerelle PayPal a rejeté la requête."
 "PayPal onboarding URL was not returned by the service.","Le service n’a pas renvoyé l’URL d’inscription PayPal."
 "PayPal order not found. Please try again.","Commande PayPal introuvable. Veuillez réessayer."
+"PayPal powers this accelerated checkout solution from Fastlane. Since you’ll share consumers’ email address with PayPal, please consult your legal advisors on the appropriate setting for your business.","Cette solution de paiement accéléré Fastlane est fournie par PayPal. L’adresse e-mail des clients étant transmise à PayPal, consultez vos conseillers juridiques pour choisir le réglage adapté à votre activité."
 "PayPal scope onboarding has failed","L’inscription de portée PayPal a échoué"
 "PayPal will automatically display each enabled funding option to eligible buyers. For example, PayPal Credit is only shown to buyers in countries where PayPal Credit is offered and the currency offered by the merchant is USD.","PayPal affiche automatiquement chaque option de financement activée aux acheteurs éligibles. Par exemple, PayPal Credit n’est proposé qu’aux acheteurs des pays où il est disponible et lorsque la devise du marchand est l’USD."
+"Payment Failed","Échec du paiement"
 "Payment Services ID was reset successfully","L’ID Payment Services a été réinitialisé"
 "Payment can't be accepted since transaction was rejected by merchant.","Le paiement ne peut pas être accepté car la transaction a été rejetée par le marchand."
 "Payment method is not eligible","Le moyen de paiement n’est pas éligible"
@@ -2023,6 +2219,7 @@
 "Preload video only when it is visible on the screen.","Précharger la vidéo uniquement lorsqu’elle est visible à l’écran."
 "Preview Page Builder content on product and category editing pages. Setting to ""No"" can improve performance in case several attributes are editable by Page Builder.","Prévisualiser le contenu Page Builder sur les pages de modification des produits et catégories. « Non » peut améliorer les performances si plusieurs attributs sont modifiables avec Page Builder."
 "Previous Page","Page précédente"
+"Price Alert","Alerte de prix"
 "Price: high to low","Prix : décroissant"
 "Price: low to high","Prix : croissant"
 "Pricing Options","Options tarifaires"
@@ -2096,7 +2293,9 @@
 "Registered notification about captured amount of %1.","Notification enregistrée pour le montant capturé de %1."
 "Regular Stop","Arrêt régulier"
 "Release notes","Notes de version"
+"Remind Password","Rappel du mot de passe"
 "Remote driver is not available.","Le pilote distant n’est pas disponible."
+"Remote shopping assistance opt-in","Accord pour l’assistance à distance aux achats"
 "Remove low quantity notification","Supprimer la notification de stock faible"
 "Removing PageBuilder's advanced content tools","Suppression des outils de contenu avancés de PageBuilder"
 "Reorder is not available.","La recommande n’est pas disponible."
@@ -2134,6 +2333,8 @@
 "Reset Payment Services ID","Réinitialiser l’ID Payment Services"
 "Residential","Résidentiel"
 "Residential Delivery","Livraison résidentielle"
+"Resize images to improve performance and decrease the file size. When you use an image from Media Gallery on the storefront, the smaller image is generated and placed instead of the original.
+                    Changing these settings will update all generated images.","Redimensionne les images pour améliorer les performances et réduire la taille des fichiers. Quand une image de la galerie de médias est utilisée sur la boutique, une version réduite est générée et affichée à la place de l’originale. Modifier ces réglages met à jour toutes les images générées."
 "Resize performed via javascript before file upload.","Redimensionnement effectué en JavaScript avant l’envoi du fichier."
 "Responsive","Adaptatif"
 "Results from resolvers in GraphQL queries","Résultats des résolveurs des requêtes GraphQL"
@@ -2192,9 +2393,11 @@
 "Select a saved address","Sélectionnez une adresse enregistrée"
 "Select a value between 2 and","Choisissez une valeur entre 2 et"
 "Select from Gallery","Sélectionner depuis la galerie"
+"Select month","Sélectionner le mois"
 "Select one or more sources","Sélectionnez une ou plusieurs sources"
 "Select the origin and destination sources to transfer product inventory quantities and additional settings. This transfers all existing quantities, setting a 0 quantity on the origin source. You have an option to unassign the origin source from the products you selected.","Sélectionnez les sources d’origine et de destination pour transférer les quantités de stock des produits, ainsi que les paramètres complémentaires. Toutes les quantités existantes sont transférées et la source d’origine passe à 0. Vous pouvez désaffecter la source d’origine des produits sélectionnés."
 "Select websites you want to exclude from this customer group.","Sélectionnez les sites web à exclure de ce groupe de clients."
+"Select year","Sélectionner l’année"
 "Select your preferred payments experience","Choisissez votre expérience de paiement"
 "SelectBuilder must implement SelectBuilderInterface.","SelectBuilder doit implémenter SelectBuilderInterface."
 "Selected Attributes\:","Attributs sélectionnés\:"
@@ -2206,6 +2409,8 @@
 "Seller Protection on eligible transactions.","Protection vendeur sur les transactions éligibles."
 "Send Order Ready For Pickup Email Copy Method","Méthode de copie de l’e-mail « Commande prête à être retirée »"
 "Send Order Ready For Pickup Email Copy To","Envoyer une copie de l’e-mail « Commande prête à être retirée » à"
+"Send Product Link to Friend","Envoyer le lien du produit à un ami"
+"Send To Friend Form","Formulaire Envoyer à un ami"
 "Send each Magento Area Code as Separate App","Envoyer chaque zone Magento comme application distincte"
 "Serie Id","ID de la série"
 "Server cannot match any of the given Accept HTTP header media type(s) from the request: ""%1"" with media types from the config of response renderer.","Le serveur ne peut faire correspondre aucun type de média de l’en-tête HTTP Accept de la requête : « %1 » avec ceux de la configuration du moteur de rendu."
@@ -2213,9 +2418,12 @@
 "Server internal error. See details in report api/%1","Erreur interne du serveur. Détails dans le rapport api/%1"
 "Session cleaning failed","Échec du nettoyage de la session"
 "Set up quickly to accept debit/credit cards and PayPal at your checkout.","Configurez rapidement l’acceptation des cartes de débit/crédit et de PayPal sur votre page de paiement."
+"Share Wishlist Form","Formulaire de partage de la liste d’achats"
 "Shipment # %1","Expédition n° %1"
 "Shipment Date","Date d’expédition"
 "Shipment Information","Informations sur l’expédition"
+"Shipment Update","Mise à jour de livraison"
+"Shipment Update for Guest","Mise à jour de livraison (invité)"
 "Shipping Source Selection","Sélection de la source d’expédition"
 "Shipping address errors","Erreurs d’adresse d’expédition"
 "Shipping address is not allowed on cart: cart contains no items for shipment.","Adresse d’expédition non autorisée pour ce panier : il ne contient aucun article à expédier."
@@ -2247,6 +2455,7 @@
 "Signature method %1 is not supported","La méthode de signature %1 n’est pas prise en charge"
 "Silver","Argent"
 "Similar Keywords","Mots-clés similaires"
+"Simple Product","Produit simple"
 "Skip review","Ignorer la vérification"
 "Skip this configuration until next login.","Ignorer cette configuration jusqu’à la prochaine connexion."
 "Skip to page %1","Aller à la page %1"
@@ -2318,7 +2527,9 @@
 "Start typing to find pages","Commencez à saisir pour trouver des pages"
 "Status Updated On:","Statut mis à jour le :"
 "Status can't be unassigned, because it is used by existing order(s).","Le statut ne peut pas être dissocié : il est utilisé par des commandes existantes."
+"Stock Alert","Alerte de stock"
 "Stock Information","Informations sur le stock"
+"Stock Sources","Sources de stock"
 "Stock Validator must implement StockValidatorInterface.","Le validateur de stock doit implémenter StockValidatorInterface."
 "Stock has at least one sale channel and could not be deleted.","Le stock a au moins un canal de vente et ne peut pas être supprimé."
 "Stock with id ""%value"" does not exist.","Le stock d’ID « %value » n’existe pas."
@@ -2339,6 +2550,8 @@
 "Sub nesting of %1 is not supported","L’imbrication de %1 n’est pas prise en charge"
 "Subcategory","Sous-catégorie"
 "Subscribed on Store View","Abonné depuis la vue magasin"
+"Subscription Confirmation","Confirmation d’abonnement"
+"Subscription Success","Abonnement confirmé"
 "Subtotal after discount","Sous-total après remise"
 "Subtotal after discount.","Sous-total après remise."
 "Success Page","Page de succès"
@@ -2629,14 +2842,18 @@
 "These apply to the customer input fields of your Fastlane module.","S’applique aux champs de saisie client de votre module Fastlane."
 "These apply to the overall Fastlane checkout module.","S’applique à l’ensemble du module de paiement Fastlane."
 "This Commerce instance is managed by an organization. Contact your organization administrator to request access.","Cette instance Commerce est gérée par une organisation. Contactez l’administrateur de votre organisation pour demander l’accès."
+"This can be used to override the default email configuration link that is sent when using the Magento Web API's to authenticate. Use the placeholder :tfat to indicate where the token should be injected","Remplace le lien de configuration envoyé par défaut par e-mail lors d’une authentification par les API web de Magento. Le marqueur :tfat indique où insérer le jeton"
 "This change only affects this website.","Ce changement ne concerne que ce site web."
 "This class must implement the ""CompilerInterface""","Cette classe doit implémenter « CompilerInterface »"
 "This class must implement the ""ResultInterface""","Cette classe doit implémenter « ResultInterface »"
 "This class needs to inherit from a class ""Template"". Verify the class and try again.","Cette classe doit hériter de la classe « Template ». Vérifiez la classe et réessayez."
 "This creditmemo no longer exists.","Cet avoir n’existe plus."
 "This customer is not authorized to access this list","Ce client n’est pas autorisé à accéder à cette liste"
+"This domain will be used when issuing and processing WebAuthn challenges via WebApi. The store domain will be used by default.","Domaine utilisé pour émettre et traiter les défis WebAuthn via l’API web. Par défaut, le domaine du magasin est utilisé."
 "This feature requires Magento 2.4.6 or higher.","Cette fonctionnalité nécessite Magento 2.4.6 ou supérieur."
 "This field is required to enable the Admin Adobe IMS Module","Ce champ est obligatoire pour activer le module Admin Adobe IMS"
+"This option applies to <strong>US</strong> merchants and buyers only. If set to yes, buyers email and telephone number will display in the PayPal Payment Modal.","Cette option ne concerne que les marchands et acheteurs des <strong>États-Unis</strong>. Avec « Oui », l’e-mail et le téléphone de l’acheteur s’affichent dans la fenêtre de paiement PayPal."
+"This option applies to <strong>US</strong> merchants and buyers only. When enabled all Express PayPal payments will try to go through the PayPal mobile app when available. This has no impact on desktop payments.","Cette option ne concerne que les marchands et acheteurs des <strong>États-Unis</strong>. Une fois activée, les paiements PayPal Express passent si possible par l’application mobile PayPal. Sans effet sur les paiements depuis un ordinateur."
 "This product is currently out of stock or not available.","Ce produit est actuellement en rupture de stock ou indisponible."
 "This search engine option is no longer supported by Adobe. It is recommended to use OpenSearch as a search engine instead.","Ce moteur de recherche n’est plus pris en charge par Adobe. Il est recommandé d’utiliser OpenSearch à la place."
 "This service provides a dynamic suite of reports with rich insights about your business.
@@ -2724,6 +2941,7 @@
 "Two Factor Auth","Authentification à deux facteurs"
 "Two-Factor Authentication lockout time (seconds)","Durée de verrouillage de l’authentification à deux facteurs (secondes)"
 "Two-Factory Authorization providers have been successfully configured","Les fournisseurs d’authentification à deux facteurs ont été configurés"
+"Two-factor authorization providers for admin users to use during login","Fournisseurs d’authentification à deux facteurs proposés aux administrateurs à la connexion"
 "TwoFactorAuth Configuration","Configuration TwoFactorAuth"
 "Type (%1) is unknown","Type (%1) inconnu"
 "Type Error occurred when creating object: %type, %msg","Erreur de type lors de la création de l’objet : %type, %msg"
@@ -2733,6 +2951,8 @@
 "UI config provider for ""%type"" is not configured.","Le fournisseur de configuration d’interface de « %type » n’est pas configuré."
 "UI config provider must implement %1","Le fournisseur de configuration d’interface doit implémenter %1"
 "UPS API endpoint URL's must use ups.com","Les URL des points d’accès de l’API UPS doivent utiliser ups.com"
+"URI to report CSP violations in admin area. Used for all admin pages that don't have own URI configured above.","URI de signalement des violations CSP dans l’administration. Utilisée pour toutes les pages d’administration sans URI propre configurée ci-dessus."
+"URI to report CSP violations on storefront. Used for all storefront pages that don't have own URI configured above.","URI de signalement des violations CSP sur la boutique. Utilisée pour toutes les pages de la boutique sans URI propre configurée ci-dessus."
 "URL key ""%1"" matches a reserved endpoint name (%2). Use another URL key.","La clé d’URL « %1 » correspond à un nom de point d’accès réservé (%2). Utilisez une autre clé d’URL."
 "URL should be in correct format and must start with HTTPS.","L’URL doit être au bon format et commencer par HTTPS."
 "USPS API endpoint URL's must use usps.com or shippingapis.com","Les URL des points d’accès de l’API USPS doivent utiliser usps.com ou shippingapis.com"
@@ -2802,6 +3022,7 @@
 "Unknown provider %1","Fournisseur %1 inconnu"
 "Unknown user %1","Utilisateur %1 inconnu"
 "Unlicensed","Sans licence"
+"Unsubscription Success","Désabonnement confirmé"
 "Unsupported cart address type","Type d’adresse de panier non pris en charge"
 "Unsupported format of schema location: '%1'","Format d’emplacement de schéma non pris en charge : « %1 »"
 "Unsupported image format. File: %1","Format d’image non pris en charge. Fichier : %1"
@@ -2828,6 +3049,7 @@
                             If set to ""Manual Selection"", the ""Login as Customer"" admin can select a Store after logging in.","Utilisez l’option « Sélection manuelle » sur une installation multi-sites où « Partager les comptes clients » est activé globalement.
                             Avec « Sélection manuelle », l’administrateur « Connexion en tant que client » choisit un magasin après la connexion."
 "Use the same email user has in Adobe IMS organization.","Utilisez le même e-mail que celui de l’utilisateur dans l’organisation Adobe IMS."
+"Use this field if your API Key was generated at Fixer.io. If your key was generated via ApiLayer then use ""Setting > General > Currency setup > Fixer Api via APILayer"" configuration.","Utilisez ce champ si votre clé d’API a été générée sur Fixer.io. Si elle l’a été via ApiLayer, utilisez la configuration « Setting > General > Currency setup > Fixer Api via APILayer »."
 "Use {YYYY} to insert the current year (updates on cache refresh).","Utilisez {YYYY} pour insérer l’année en cours (mise à jour à l’actualisation du cache)."
 "Used In","Utilisée dans"
 "Used in Categories","Utilisée dans les catégories"
@@ -2837,6 +3059,7 @@
 "Used to sign requests to call Commerce Services in sandbox environment.","Sert à signer les requêtes vers Commerce Services en environnement Sandbox."
 "User Expiration","Expiration de l’utilisateur"
 "User Guides","Guides utilisateur"
+"User Notification","Notification utilisateur"
 "User Type","Type d’utilisateur"
 "User agent exceptions override product and CMS pages rules.","Les exceptions par user agent priment sur les règles des pages produit et CMS."
 "User is not a member of configured Adobe Organization.","L’utilisateur n’est pas membre de l’organisation Adobe configurée."
@@ -2877,6 +3100,7 @@
 "View Credit Memo for #%1","Avoir de la commande n° %1"
 "View Invoice # %1","Facture n° %1"
 "View Invoice #%1","Facture n° %1"
+"View Login as Customer Log","Voir le journal Connexion en tant que client"
 "View Shipment #%1","Expédition n° %1"
 "View Shipment #1","Voir l’expédition n° 1"
 "View all","Tout voir"
@@ -2886,6 +3110,7 @@
 "Viewed Products Images Only Template","Modèle images seules des produits consultés"
 "Viewed Products Images and Names Template","Modèle images et noms des produits consultés"
 "Viewed Products Names Only Template","Modèle noms seuls des produits consultés"
+"Virtual Product","Produit virtuel"
 "Walking","À pied"
 "Warning!<br>This action will remove this user from already assigned role.<br>Are you sure?","Attention !<br>Cette action retirera cet utilisateur du rôle qui lui est attribué.<br>Confirmez-vous ?"
 "Warning!<br>This action will remove those users from already assigned roles.<br>Are you sure?","Attention !<br>Cette action retirera ces utilisateurs des rôles qui leur sont attribués.<br>Confirmez-vous ?"
@@ -2914,6 +3139,7 @@
 "We strongly recommend to enable a <a href=""https://experienceleague.adobe.com/docs/commerce-admin/systems/security/captcha/security-google-recaptcha.html"" target=""_blank"">CAPTCHA solution</a> alongside enabling ""Email to a Friend"" to ensure abuse of this feature does not occur.","Nous recommandons vivement d’activer une <a href=""https://experienceleague.adobe.com/docs/commerce-admin/systems/security/captcha/security-google-recaptcha.html"" target=""_blank"">solution CAPTCHA</a> en même temps que « Envoyer à un ami » pour éviter les abus de cette fonctionnalité."
 "We were unable to find nearby locations for provided search query.","Aucun point de retrait trouvé à proximité pour cette recherche."
 "We will authorize %1 after the payment is approved at the payment gateway.","Nous autoriserons %1 une fois le paiement approuvé par la passerelle de paiement."
+"We will disable this feature if the value is empty. ","Nous désactiverons cette fonctionnalité si la valeur est vide. "
 "We'll email you an order and pick-up confirmation with details.","Nous vous enverrons par e-mail une confirmation de commande et de retrait avec les détails."
 "Web Api Input Limits","Limites d’entrée de l’API Web"
 "WebAPI Actions","Actions WebAPI"
@@ -2924,6 +3150,7 @@
 "We’re unable to take that order right now.","Nous ne pouvons pas prendre cette commande pour le moment."
 "When Cookie Restriction Mode is enabled, visitors to your store are notified that cookies are required for full-featured operations.","Lorsque le mode de restriction des cookies est activé, les visiteurs sont informés que les cookies sont nécessaires au fonctionnement complet de la boutique."
 "When applicable, taxes (sales tax, VAT etc.) are included in the rate","Le cas échéant, les taxes (taxe de vente, TVA, etc.) sont incluses dans le tarif"
+"When applicable, taxes (sales tax, VAT etc.) are included in the rate.","Le cas échéant, les taxes (taxe de vente, TVA, etc.) sont incluses dans le tarif."
 "When coupon quantity exceeds %1, the coupon code length must be minimum %2","Au-delà de %1 codes, la longueur du code de réduction doit être d’au moins %2"
 "When editing a product URL rewrites can be generated in website or in view scope.","Lors de la modification d’un produit, les réécritures d’URL peuvent être générées au niveau du site web ou de la vue."
 "When editing a product, URL rewrites can be generated in website or in view scope.","Lors de la modification d’un produit, les réécritures d’URL peuvent être générées au niveau du site web ou de la vue."
