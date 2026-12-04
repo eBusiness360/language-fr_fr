@@ -2,6 +2,14 @@
 
 Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions : [SemVer](https://semver.org/lang/fr/).
 
+## [2.1.1] — 2026-12-04
+
+### Modifié
+- `amasty.csv` : dans Amasty Sales Reps and Dealers, « Dealer » se traduit désormais « agent commercial »
+  et non plus « revendeur » (39 chaînes : libellés de la boutique, du compte client, des commandes, des
+  utilisateurs et de la configuration). Dans ce module, un « dealer » est un commercial rattaché à des
+  clients ; « revendeur » prêtait à confusion avec les points de vente des localisateurs de magasins.
+
 ## [2.1.0] — 2026-11-30
 
 ### Ajouté
