@@ -2,6 +2,14 @@
 
 Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions : [SemVer](https://semver.org/lang/fr/).
 
+## [2.1.2] — 2026-12-07
+
+### Ajouté
+- `core.csv` : « Order Placed by Store Administrator » → « Commande passée par notre service client »,
+  commentaire visible du client sur toute commande passée depuis l'administration. Magento l'enregistre
+  sans traduction : la chaîne n'est prise en compte qu'avec `maxcode/module-translation-fixes` ≥ 1.2.0,
+  qui la traduit à l'affichage.
+
 ## [2.1.1] — 2026-12-04
 
 ### Modifié
