@@ -2,6 +2,15 @@
 
 Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions : [SemVer](https://semver.org/lang/fr/).
 
+## [2.1.3] — 2026-12-10
+
+### Modifié
+- `core.csv` : « One or more input exceptions have occurred. » → « Votre saisie comporte une ou plusieurs
+  erreurs. » (au lieu de « exceptions de saisie »), message affiché en tête des erreurs de formulaire.
+- `corrections-communautaire.csv` : « "%fieldName" is required. Enter and try again. » → « Le champ
+  « %fieldName » est obligatoire. » (accord faux avec les libellés féminins : « "Adresse" est requis »).
+  Avec `maxcode/module-translation-fixes` ≥ 1.3.0, %fieldName est le libellé du champ et non son code.
+
 ## [2.1.2] — 2026-12-07
 
 ### Ajouté
