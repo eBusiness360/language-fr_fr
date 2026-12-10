@@ -2008,7 +2008,7 @@
 "On Hover","Au survol"
 "Onboarding was not completed successfully. Please try again.","L’inscription n’a pas abouti. Veuillez réessayer."
 "One or more input exceptions have occurred while processing bulk.","Une ou plusieurs exceptions de saisie sont survenues lors du traitement en masse."
-"One or more input exceptions have occurred.","Une ou plusieurs exceptions de saisie sont survenues."
+"One or more input exceptions have occurred.","Votre saisie comporte une ou plusieurs erreurs."
 "OneTouch Message","Message OneTouch"
 "Onetouch prompt was denied or timed out.","La demande OneTouch a été refusée ou a expiré."
 "Only %s of %s available","Seulement %s sur %s disponible(s)"

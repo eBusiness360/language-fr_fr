@@ -2,3 +2,4 @@
 "Update Wish List","Mettre à jour la liste d’achats"
 "Share Wish List","Partager la liste d’achats"
 "Selected Attributes:","Attributs sélectionnés :"
+"""%fieldName"" is required. Enter and try again.","Le champ « %fieldName » est obligatoire."
