@@ -2,6 +2,13 @@
 
 Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions : [SemVer](https://semver.org/lang/fr/).
 
+## [2.1.4] — 2026-12-14
+
+### Ajouté
+- `core.csv` : « (%1 record) » → « (%1 élément) » et « (%1 records) » → « (%1 éléments) », fin de la question de
+  confirmation des actions de masse du BO. Magento écrit ce texte en dur : les deux chaînes ne sont prises en
+  compte qu'avec `maxcode/module-translation-fixes` ≥ 1.4.0.
+
 ## [2.1.3] — 2026-12-10
 
 ### Modifié

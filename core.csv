@@ -434,6 +434,8 @@
 "%name,","Bonjour %name,"
 "%status (%count in backlog)","%status (%count en attente)"
 "%user_name, you now have access to Adobe Commerce","%user_name, vous avez maintenant accès à Adobe Commerce"
+"(%1 record)","(%1 élément)"
+"(%1 records)","(%1 éléments)"
 "(ex. AW-XXXXXXXX)","(par exemple AW-XXXXXXXX)"
 "(ex. G-XXXXXXXX)","(par exemple G-XXXXXXXX)"
 "**Adobe technical support is available for eligible Adobe Commerce and Magento Open Source customers. Please reach out to your Adobe Commerce or Payment Services representative to learn more.","**Le support technique Adobe est disponible pour les clients Adobe Commerce et Magento Open Source éligibles. Contactez votre représentant Adobe Commerce ou Payment Services pour en savoir plus."
