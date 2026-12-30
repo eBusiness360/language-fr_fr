@@ -24,11 +24,18 @@ It also leaves untouched the French translations that modules ship themselves.
 ## Installation
 
 ```bash
+bin/magento maintenance:enable
 composer require "maxcode/language-fr_fr:*"
 bin/magento setup:upgrade
-bin/magento cache:clean translate
-bin/magento setup:static-content:deploy fr_FR   # in production mode
+bin/magento setup:di:compile
+bin/magento setup:static-content:deploy fr_FR en_US
+bin/magento cache:flush
+bin/magento maintenance:disable
 ```
+
+- **Update**: the same commands, with `composer update "maxcode/*"` instead of the `composer require` line.
+- Replace `fr_FR en_US` with the languages of your store and its admin.
+- Developer mode: skip `setup:di:compile` and `setup:static-content:deploy`.
 
 Optional, for the strings Magento does not expose to translation:
 
