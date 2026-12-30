@@ -24,7 +24,7 @@ Il laisse aussi intactes les traductions françaises que les modules livrent eux
 ## Installation
 
 ```bash
-composer require maxcode/language-fr_fr
+composer require "maxcode/language-fr_fr:*"
 bin/magento setup:upgrade
 bin/magento cache:clean translate
 bin/magento setup:static-content:deploy fr_FR   # en mode production
@@ -33,7 +33,7 @@ bin/magento setup:static-content:deploy fr_FR   # en mode production
 Facultatif, pour les chaînes que Magento n'expose pas à la traduction :
 
 ```bash
-composer require maxcode/module-translation-fixes
+composer require "maxcode/module-translation-fixes:*"
 ```
 
 Les traductions de modules absents de votre boutique sont sans effet.
